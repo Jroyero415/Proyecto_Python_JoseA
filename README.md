@@ -1,2 +1,2 @@
-# Proyecto_Python_JoseA
-Proyecto de python, de control de horas trabajadas semanales
+# Proyectos_Python_JoseA
+En este repository estare subiendo Proyecto de python de trabajos de la UNIVERSIDAD.
